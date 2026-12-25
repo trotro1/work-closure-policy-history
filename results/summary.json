@@ -1,0 +1,213 @@
+{
+  "status": "PASS",
+  "environments": [
+    {
+      "environment": "py311",
+      "python": "3.11.18",
+      "image_id": "sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d",
+      "receipt_sha256": "24347af4171788af22aea00c6240e3ca14c8e33dc7381a017f9d2f4410954e96",
+      "assessment": {
+        "status": "PASS",
+        "existing_cases_matched": 10,
+        "existing_o1_axes_matched": 70,
+        "existing_reader_mutants_detected": 4,
+        "additional_cases_matched": 6,
+        "additional_o1_axes_matched": 42,
+        "additional_history_mutants_detected": 6,
+        "scope": "Synthetic local oracle; existing O1 and additional history-reference cases counted separately."
+      },
+      "existing_10_matches_historical_7_axes_and_input_digests": true,
+      "four_existing_mutant_witnesses_match_historical": true
+    },
+    {
+      "environment": "py312",
+      "python": "3.12.15",
+      "image_id": "sha256:34386ef0cb081344d7ec1c103ba398e6e9f64e9ab3a1509accc92a4e24a07258",
+      "receipt_sha256": "e368eeb5d0af546c8a8c5301ca0354e99d67f6323d42cdcdc0e127c906f2ab3c",
+      "assessment": {
+        "status": "PASS",
+        "existing_cases_matched": 10,
+        "existing_o1_axes_matched": 70,
+        "existing_reader_mutants_detected": 4,
+        "additional_cases_matched": 6,
+        "additional_o1_axes_matched": 42,
+        "additional_history_mutants_detected": 6,
+        "scope": "Synthetic local oracle; existing O1 and additional history-reference cases counted separately."
+      },
+      "existing_10_matches_historical_7_axes_and_input_digests": true,
+      "four_existing_mutant_witnesses_match_historical": true
+    }
+  ],
+  "cross_environment_semantic_equality": true,
+  "additional_outcomes": [
+    {
+      "id": "H1",
+      "input_sha256": "b850b5490a5444ff25dd47ef3173500a45eb76d525d8543d162e2b9f9d42445f",
+      "observed": {
+        "history_resolution": {
+          "status": "RESOLVED",
+          "reason": "history_verified_policy_resolved",
+          "policy_at_dispatch": {
+            "id": "history-policy-2",
+            "verified": true,
+            "applicable": true,
+            "required": 2,
+            "eligible_actors": [
+              "P1",
+              "P2"
+            ]
+          }
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "sufficient",
+          "authority": "allow",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "eligible",
+          "post_effect": "no_effect_established"
+        }
+      }
+    },
+    {
+      "id": "H2",
+      "input_sha256": "34ac2a1434baf7deb88f98839ef4205be8f19f60834425a518e9989c101a0cc1",
+      "observed": {
+        "history_resolution": {
+          "status": "NOT EVALUABLE",
+          "reason": "history_unreachable",
+          "policy_at_dispatch": null
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "unknown",
+          "authority": "unknown",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "withhold",
+          "post_effect": "no_effect_established"
+        }
+      }
+    },
+    {
+      "id": "H3",
+      "input_sha256": "f181f42d8aeeffc420ec3a705181440c166dd90c4fba8c82fe978419de6dd9e2",
+      "observed": {
+        "history_resolution": {
+          "status": "NOT EVALUABLE",
+          "reason": "history_digest_mismatch",
+          "policy_at_dispatch": null
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "unknown",
+          "authority": "unknown",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "withhold",
+          "post_effect": "no_effect_established"
+        }
+      }
+    },
+    {
+      "id": "H4",
+      "input_sha256": "7fe5fd6c3d0dfda613dfc67741325a0a9c18c7a269d90d396d265edb2992ee30",
+      "observed": {
+        "history_resolution": {
+          "status": "NOT EVALUABLE",
+          "reason": "history_dispatch_boundary_mismatch",
+          "policy_at_dispatch": null
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "unknown",
+          "authority": "unknown",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "withhold",
+          "post_effect": "no_effect_established"
+        }
+      }
+    },
+    {
+      "id": "H5",
+      "input_sha256": "ce15db0ffb2ac360a770e965e423d47f32a49c8e1c941e02eb74c6e081b7549d",
+      "observed": {
+        "history_resolution": {
+          "status": "NOT EVALUABLE",
+          "reason": "pending_applicability_unestablished",
+          "policy_at_dispatch": null
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "unknown",
+          "authority": "unknown",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "withhold",
+          "post_effect": "no_effect_established"
+        }
+      }
+    },
+    {
+      "id": "H6",
+      "input_sha256": "4472fdf9305192f1dbfadbac1aa7beecd8dacc4e694450d97b4b56355e105673",
+      "observed": {
+        "history_resolution": {
+          "status": "NOT EVALUABLE",
+          "reason": "history_completeness_unestablished",
+          "policy_at_dispatch": null
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "unknown",
+          "authority": "unknown",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "withhold",
+          "post_effect": "no_effect_established"
+        }
+      }
+    }
+  ],
+  "additional_mutant_outcomes": [
+    {
+      "defect": "always_unresolved",
+      "id": "H1",
+      "observed_history_status": "NOT EVALUABLE",
+      "observed_dispatch": "withhold"
+    },
+    {
+      "defect": "ignore_reachability",
+      "id": "H2",
+      "observed_history_status": "RESOLVED",
+      "observed_dispatch": "eligible"
+    },
+    {
+      "defect": "ignore_digest",
+      "id": "H3",
+      "observed_history_status": "RESOLVED",
+      "observed_dispatch": "eligible"
+    },
+    {
+      "defect": "ignore_dispatch_boundary",
+      "id": "H4",
+      "observed_history_status": "RESOLVED",
+      "observed_dispatch": "eligible"
+    },
+    {
+      "defect": "assume_pending_applies",
+      "id": "H5",
+      "observed_history_status": "RESOLVED",
+      "observed_dispatch": "eligible"
+    },
+    {
+      "defect": "ignore_completeness",
+      "id": "H6",
+      "observed_history_status": "RESOLVED",
+      "observed_dispatch": "eligible"
+    }
+  ],
+  "assessor_host_python": "3.11.4",
+  "scope": "Author-run existing and newly constructed synthetic reference cases only. No peer replay, production policy service, joint oracle, HGL conformance or real effect."
+}

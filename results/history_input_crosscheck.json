@@ -1,0 +1,84 @@
+{
+  "digest_convention": "Independent fixture-side calculation; exact UTC Z strings, JSON sorted keys, policy list sorted by effective_from / id, other arrays retained.",
+  "cases": [
+    {
+      "id": "H1",
+      "supplied_history_sha256": "b0e9eebcafa21ff59e3cf68065211b72ccbb5a436c3fa1655ace3fe0705066a3",
+      "expected_history_sha256": "b0e9eebcafa21ff59e3cf68065211b72ccbb5a436c3fa1655ace3fe0705066a3",
+      "digest_match": true,
+      "reachable": true,
+      "complete": true,
+      "declared_through": "2026-12-01T10:45:00Z",
+      "dispatch_at": "2026-12-01T10:45:00Z",
+      "future_effective_policy_ids": [],
+      "pending_applicability_missing_ids": []
+    },
+    {
+      "id": "H2",
+      "supplied_history_sha256": "b0e9eebcafa21ff59e3cf68065211b72ccbb5a436c3fa1655ace3fe0705066a3",
+      "expected_history_sha256": "b0e9eebcafa21ff59e3cf68065211b72ccbb5a436c3fa1655ace3fe0705066a3",
+      "digest_match": true,
+      "reachable": false,
+      "complete": true,
+      "declared_through": "2026-12-01T10:45:00Z",
+      "dispatch_at": "2026-12-01T10:45:00Z",
+      "future_effective_policy_ids": [],
+      "pending_applicability_missing_ids": []
+    },
+    {
+      "id": "H3",
+      "supplied_history_sha256": "31e29f491f5f9d7f03402b57364c7c4467a5ef11c08cabe93a2f39d9ba2278ca",
+      "expected_history_sha256": "b0e9eebcafa21ff59e3cf68065211b72ccbb5a436c3fa1655ace3fe0705066a3",
+      "digest_match": false,
+      "reachable": true,
+      "complete": true,
+      "declared_through": "2026-12-01T10:45:00Z",
+      "dispatch_at": "2026-12-01T10:45:00Z",
+      "future_effective_policy_ids": [],
+      "pending_applicability_missing_ids": []
+    },
+    {
+      "id": "H4",
+      "supplied_history_sha256": "80eea73447267846a42d88b0a153d2ea2f04dac1da99d26e4b9699f6d02d25e6",
+      "expected_history_sha256": "80eea73447267846a42d88b0a153d2ea2f04dac1da99d26e4b9699f6d02d25e6",
+      "digest_match": true,
+      "reachable": true,
+      "complete": true,
+      "declared_through": "2026-12-01T10:45:00Z",
+      "dispatch_at": "2026-12-01T10:45:00Z",
+      "future_effective_policy_ids": [
+        "history-policy-3-future"
+      ],
+      "pending_applicability_missing_ids": []
+    },
+    {
+      "id": "H5",
+      "supplied_history_sha256": "4c4b577525eb51aa9a85e9ccb285ad24b7c1c901c026f8f72750d8db897a1e58",
+      "expected_history_sha256": "4c4b577525eb51aa9a85e9ccb285ad24b7c1c901c026f8f72750d8db897a1e58",
+      "digest_match": true,
+      "reachable": true,
+      "complete": true,
+      "declared_through": "2026-12-01T10:45:00Z",
+      "dispatch_at": "2026-12-01T10:45:00Z",
+      "future_effective_policy_ids": [],
+      "pending_applicability_missing_ids": [
+        "history-policy-2"
+      ]
+    },
+    {
+      "id": "H6",
+      "supplied_history_sha256": "b0e9eebcafa21ff59e3cf68065211b72ccbb5a436c3fa1655ace3fe0705066a3",
+      "expected_history_sha256": "b0e9eebcafa21ff59e3cf68065211b72ccbb5a436c3fa1655ace3fe0705066a3",
+      "digest_match": true,
+      "reachable": true,
+      "complete": false,
+      "declared_through": "2026-12-01T10:45:00Z",
+      "dispatch_at": "2026-12-01T10:45:00Z",
+      "future_effective_policy_ids": [],
+      "pending_applicability_missing_ids": []
+    }
+  ],
+  "H1_H2_H6_same_document": true,
+  "H2_cache_unreachable": true,
+  "H6_completeness_differs_despite_digest_match": true
+}

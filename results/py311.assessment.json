@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "existing_cases_matched": 10,
+  "existing_o1_axes_matched": 70,
+  "existing_reader_mutants_detected": 4,
+  "additional_cases_matched": 6,
+  "additional_o1_axes_matched": 42,
+  "additional_history_mutants_detected": 6,
+  "scope": "Synthetic local oracle; existing O1 and additional history-reference cases counted separately."
+}

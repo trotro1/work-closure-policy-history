@@ -1,0 +1,9 @@
+{
+  "coverage": "mismatch",
+  "sufficiency": "insufficient",
+  "authority": "unknown",
+  "effect": "no_commit_established",
+  "withdrawal": "none_observed",
+  "dispatch": "withhold",
+  "post_effect": "no_effect_established"
+}

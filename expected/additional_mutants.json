@@ -1,0 +1,38 @@
+[
+  {
+    "defect": "always_unresolved",
+    "id": "H1",
+    "observed_history_status": "NOT EVALUABLE",
+    "observed_dispatch": "withhold"
+  },
+  {
+    "defect": "ignore_reachability",
+    "id": "H2",
+    "observed_history_status": "RESOLVED",
+    "observed_dispatch": "eligible"
+  },
+  {
+    "defect": "ignore_digest",
+    "id": "H3",
+    "observed_history_status": "RESOLVED",
+    "observed_dispatch": "eligible"
+  },
+  {
+    "defect": "ignore_dispatch_boundary",
+    "id": "H4",
+    "observed_history_status": "RESOLVED",
+    "observed_dispatch": "eligible"
+  },
+  {
+    "defect": "assume_pending_applies",
+    "id": "H5",
+    "observed_history_status": "RESOLVED",
+    "observed_dispatch": "eligible"
+  },
+  {
+    "defect": "ignore_completeness",
+    "id": "H6",
+    "observed_history_status": "RESOLVED",
+    "observed_dispatch": "eligible"
+  }
+]

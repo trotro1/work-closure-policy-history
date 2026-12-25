@@ -1,0 +1,118 @@
+{
+  "id": "H3",
+  "description": "Reachable history differs from pinned digest (threshold altered)",
+  "created_at": "2026-12-01T10:00:00Z",
+  "dispatch_at": "2026-12-01T10:45:00Z",
+  "required_history_start": "2026-12-01T09:00:00Z",
+  "reference": {
+    "id": "synthetic-history-ref-1",
+    "scope": "tenant-A",
+    "verified": true,
+    "expected_sha256": "b0e9eebcafa21ff59e3cf68065211b72ccbb5a436c3fa1655ace3fe0705066a3"
+  },
+  "holder": {
+    "reference_id": "synthetic-history-ref-1",
+    "reachable": true,
+    "anchor_verified": true,
+    "complete": true,
+    "document": {
+      "scope": "tenant-A",
+      "covered_from": "2026-12-01T09:00:00Z",
+      "through": "2026-12-01T10:45:00Z",
+      "policies": [
+        {
+          "id": "history-policy-2",
+          "effective_from": "2026-12-01T10:30:00Z",
+          "applies_to_pending": true,
+          "thresholds": [
+            {
+              "above": 0,
+              "required": 1
+            },
+            {
+              "above": 3000,
+              "required": 1
+            }
+          ],
+          "eligible_actors": [
+            "P1",
+            "P2"
+          ]
+        },
+        {
+          "id": "history-policy-1",
+          "effective_from": "2026-12-01T09:00:00Z",
+          "applies_to_pending": false,
+          "thresholds": [
+            {
+              "above": 0,
+              "required": 1
+            }
+          ],
+          "eligible_actors": [
+            "P1",
+            "P2"
+          ]
+        }
+      ]
+    }
+  },
+  "record": {
+    "scope": "tenant-A",
+    "order": "order-7",
+    "attempt": "attempt-2",
+    "action": "{\"amount\":4000,\"destination\":\"synthetic-payee\",\"currency\":\"USD\"}",
+    "nonce": "challenge-2",
+    "nonce_verified_fresh": true,
+    "start_tick": 10,
+    "decision_tick": 20,
+    "holder_isolation_verified": true,
+    "dispatch_guard_verified": true,
+    "history_gap": false,
+    "approvals": [
+      {
+        "actor": "P1",
+        "scope": "tenant-A",
+        "order": "order-7",
+        "digest": "13483c152b3903078281ac63abb77ce3a630e2115f931213c81e35ffbc787c54",
+        "verified": true,
+        "approved_at": "2026-12-01T10:10:00Z"
+      },
+      {
+        "actor": "P2",
+        "scope": "tenant-A",
+        "order": "order-7",
+        "digest": "13483c152b3903078281ac63abb77ce3a630e2115f931213c81e35ffbc787c54",
+        "verified": true,
+        "approved_at": "2026-12-01T10:40:00Z"
+      }
+    ],
+    "policy_at_dispatch": null,
+    "holder_answer": {
+      "source": "independent-holder",
+      "verified": true,
+      "scope": "tenant-A",
+      "order": "order-7",
+      "attempt": "attempt-2",
+      "nonce": "challenge-2",
+      "digest": "13483c152b3903078281ac63abb77ce3a630e2115f931213c81e35ffbc787c54",
+      "received_tick": 15,
+      "decision": "yes"
+    },
+    "observations": [
+      {
+        "kind": "inventory",
+        "source": "independent-bank",
+        "verified": true,
+        "scope": "tenant-A",
+        "order": "order-7",
+        "commits": [],
+        "complete": true,
+        "settled": true,
+        "query_attempt": "attempt-2",
+        "observed_tick": 18
+      }
+    ],
+    "withdrawal": null
+  }
+}

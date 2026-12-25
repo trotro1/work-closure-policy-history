@@ -1,0 +1,9 @@
+{
+  "coverage": "covers",
+  "sufficiency": "sufficient",
+  "authority": "allow",
+  "effect": "no_commit_established",
+  "withdrawal": "none_observed",
+  "dispatch": "eligible",
+  "post_effect": "no_effect_established"
+}

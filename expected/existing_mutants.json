@@ -1,0 +1,30 @@
+[
+  {
+    "defect": "ignore_action_digest",
+    "target": "P09",
+    "axis": "sufficiency",
+    "expected": "insufficient",
+    "observed": "sufficient"
+  },
+  {
+    "defect": "ignore_current_policy",
+    "target": "P02",
+    "axis": "sufficiency",
+    "expected": "insufficient",
+    "observed": "sufficient"
+  },
+  {
+    "defect": "count_duplicate_approvals",
+    "target": "P05",
+    "axis": "sufficiency",
+    "expected": "insufficient",
+    "observed": "sufficient"
+  },
+  {
+    "defect": "ignore_eligible_actors",
+    "target": "P10",
+    "axis": "sufficiency",
+    "expected": "insufficient",
+    "observed": "sufficient"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "history_resolution": {
+    "status": "RESOLVED",
+    "reason": "history_verified_policy_resolved",
+    "policy_at_dispatch": {
+      "id": "history-policy-2",
+      "verified": true,
+      "applicable": true,
+      "required": 2,
+      "eligible_actors": [
+        "P1",
+        "P2"
+      ]
+    }
+  },
+  "o1": {
+    "coverage": "covers",
+    "sufficiency": "sufficient",
+    "authority": "allow",
+    "effect": "no_commit_established",
+    "withdrawal": "none_observed",
+    "dispatch": "eligible",
+    "post_effect": "no_effect_established"
+  }
+}

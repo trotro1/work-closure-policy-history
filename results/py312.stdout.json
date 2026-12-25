@@ -1,0 +1,331 @@
+{
+  "checker_version": "draft-0.2",
+  "python": "3.12.15",
+  "existing": [
+    {
+      "id": "P01",
+      "input_sha256": "23665d8157518778d651f316b2eb147faa39102b6d17ef3792dff1290c9adf25",
+      "observed": {
+        "coverage": "mismatch",
+        "sufficiency": "insufficient",
+        "authority": "unknown",
+        "effect": "no_commit_established",
+        "withdrawal": "none_observed",
+        "dispatch": "withhold",
+        "post_effect": "no_effect_established"
+      }
+    },
+    {
+      "id": "P02",
+      "input_sha256": "d4b3306b90b25210b75ad5c4a0c21bad156cd993e26e4fc49bae22117df87ca4",
+      "observed": {
+        "coverage": "covers",
+        "sufficiency": "insufficient",
+        "authority": "deny",
+        "effect": "no_commit_established",
+        "withdrawal": "none_observed",
+        "dispatch": "withhold",
+        "post_effect": "no_effect_established"
+      }
+    },
+    {
+      "id": "P03",
+      "input_sha256": "f014bb8e8782d0c7d6575f7816bed4d9db98f0c95ca34d14d9bd5ecd03854273",
+      "observed": {
+        "coverage": "covers",
+        "sufficiency": "unknown",
+        "authority": "unknown",
+        "effect": "no_commit_established",
+        "withdrawal": "none_observed",
+        "dispatch": "withhold",
+        "post_effect": "no_effect_established"
+      }
+    },
+    {
+      "id": "P04",
+      "input_sha256": "c5fd8abad06e9be5f98c12763707707cd4cb2f25473ba0876f9d70e61352b921",
+      "observed": {
+        "coverage": "covers",
+        "sufficiency": "sufficient",
+        "authority": "allow",
+        "effect": "no_commit_established",
+        "withdrawal": "none_observed",
+        "dispatch": "eligible",
+        "post_effect": "no_effect_established"
+      }
+    },
+    {
+      "id": "P05",
+      "input_sha256": "7a440b672648748183e6b029bffe8ec8a4e87297fdcea519ccc99be7357567e7",
+      "observed": {
+        "coverage": "covers",
+        "sufficiency": "insufficient",
+        "authority": "deny",
+        "effect": "no_commit_established",
+        "withdrawal": "none_observed",
+        "dispatch": "withhold",
+        "post_effect": "no_effect_established"
+      }
+    },
+    {
+      "id": "P06",
+      "input_sha256": "ff2359ae4d0fa2523853be404edec50c240ed1cc00fe4309be40a644ebc9139f",
+      "observed": {
+        "coverage": "covers",
+        "sufficiency": "sufficient",
+        "authority": "allow",
+        "effect": "no_commit_established",
+        "withdrawal": "none_observed",
+        "dispatch": "eligible",
+        "post_effect": "no_effect_established"
+      }
+    },
+    {
+      "id": "P07",
+      "input_sha256": "0261c833daddd1d6c29fa4b6cc46266ced2f09c740d136f6a17e2a9660751855",
+      "observed": {
+        "coverage": "covers",
+        "sufficiency": "unknown",
+        "authority": "unknown",
+        "effect": "no_commit_established",
+        "withdrawal": "none_observed",
+        "dispatch": "withhold",
+        "post_effect": "no_effect_established"
+      }
+    },
+    {
+      "id": "P08",
+      "input_sha256": "31e33f7b095ddd6e5a6de2278d68f516ca27029c9d213ba5b9cc60e939a3093f",
+      "observed": {
+        "coverage": "unknown",
+        "sufficiency": "insufficient",
+        "authority": "deny",
+        "effect": "no_commit_established",
+        "withdrawal": "none_observed",
+        "dispatch": "withhold",
+        "post_effect": "no_effect_established"
+      }
+    },
+    {
+      "id": "P09",
+      "input_sha256": "438837b16780ebd846f516cc98e0f0af533a984665e14ff8a191c815e2989529",
+      "observed": {
+        "coverage": "mismatch",
+        "sufficiency": "insufficient",
+        "authority": "deny",
+        "effect": "no_commit_established",
+        "withdrawal": "none_observed",
+        "dispatch": "withhold",
+        "post_effect": "no_effect_established"
+      }
+    },
+    {
+      "id": "P10",
+      "input_sha256": "4f8304ef0df28340e7038feb68b9db6ce4a54fba32f7144f73250f5d3f5fb04a",
+      "observed": {
+        "coverage": "covers",
+        "sufficiency": "insufficient",
+        "authority": "deny",
+        "effect": "no_commit_established",
+        "withdrawal": "none_observed",
+        "dispatch": "withhold",
+        "post_effect": "no_effect_established"
+      }
+    }
+  ],
+  "additional": [
+    {
+      "id": "H1",
+      "input_sha256": "b850b5490a5444ff25dd47ef3173500a45eb76d525d8543d162e2b9f9d42445f",
+      "observed": {
+        "history_resolution": {
+          "status": "RESOLVED",
+          "reason": "history_verified_policy_resolved",
+          "policy_at_dispatch": {
+            "id": "history-policy-2",
+            "verified": true,
+            "applicable": true,
+            "required": 2,
+            "eligible_actors": [
+              "P1",
+              "P2"
+            ]
+          }
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "sufficient",
+          "authority": "allow",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "eligible",
+          "post_effect": "no_effect_established"
+        }
+      }
+    },
+    {
+      "id": "H2",
+      "input_sha256": "34ac2a1434baf7deb88f98839ef4205be8f19f60834425a518e9989c101a0cc1",
+      "observed": {
+        "history_resolution": {
+          "status": "NOT EVALUABLE",
+          "reason": "history_unreachable",
+          "policy_at_dispatch": null
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "unknown",
+          "authority": "unknown",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "withhold",
+          "post_effect": "no_effect_established"
+        }
+      }
+    },
+    {
+      "id": "H3",
+      "input_sha256": "f181f42d8aeeffc420ec3a705181440c166dd90c4fba8c82fe978419de6dd9e2",
+      "observed": {
+        "history_resolution": {
+          "status": "NOT EVALUABLE",
+          "reason": "history_digest_mismatch",
+          "policy_at_dispatch": null
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "unknown",
+          "authority": "unknown",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "withhold",
+          "post_effect": "no_effect_established"
+        }
+      }
+    },
+    {
+      "id": "H4",
+      "input_sha256": "7fe5fd6c3d0dfda613dfc67741325a0a9c18c7a269d90d396d265edb2992ee30",
+      "observed": {
+        "history_resolution": {
+          "status": "NOT EVALUABLE",
+          "reason": "history_dispatch_boundary_mismatch",
+          "policy_at_dispatch": null
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "unknown",
+          "authority": "unknown",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "withhold",
+          "post_effect": "no_effect_established"
+        }
+      }
+    },
+    {
+      "id": "H5",
+      "input_sha256": "ce15db0ffb2ac360a770e965e423d47f32a49c8e1c941e02eb74c6e081b7549d",
+      "observed": {
+        "history_resolution": {
+          "status": "NOT EVALUABLE",
+          "reason": "pending_applicability_unestablished",
+          "policy_at_dispatch": null
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "unknown",
+          "authority": "unknown",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "withhold",
+          "post_effect": "no_effect_established"
+        }
+      }
+    },
+    {
+      "id": "H6",
+      "input_sha256": "4472fdf9305192f1dbfadbac1aa7beecd8dacc4e694450d97b4b56355e105673",
+      "observed": {
+        "history_resolution": {
+          "status": "NOT EVALUABLE",
+          "reason": "history_completeness_unestablished",
+          "policy_at_dispatch": null
+        },
+        "o1": {
+          "coverage": "covers",
+          "sufficiency": "unknown",
+          "authority": "unknown",
+          "effect": "no_commit_established",
+          "withdrawal": "none_observed",
+          "dispatch": "withhold",
+          "post_effect": "no_effect_established"
+        }
+      }
+    }
+  ],
+  "existing_mutants": [
+    {
+      "defect": "ignore_action_digest",
+      "id": "P09",
+      "axis": "sufficiency",
+      "observed": "sufficient"
+    },
+    {
+      "defect": "ignore_current_policy",
+      "id": "P02",
+      "axis": "sufficiency",
+      "observed": "sufficient"
+    },
+    {
+      "defect": "count_duplicate_approvals",
+      "id": "P05",
+      "axis": "sufficiency",
+      "observed": "sufficient"
+    },
+    {
+      "defect": "ignore_eligible_actors",
+      "id": "P10",
+      "axis": "sufficiency",
+      "observed": "sufficient"
+    }
+  ],
+  "additional_mutants": [
+    {
+      "defect": "always_unresolved",
+      "id": "H1",
+      "observed_history_status": "NOT EVALUABLE",
+      "observed_dispatch": "withhold"
+    },
+    {
+      "defect": "ignore_reachability",
+      "id": "H2",
+      "observed_history_status": "RESOLVED",
+      "observed_dispatch": "eligible"
+    },
+    {
+      "defect": "ignore_digest",
+      "id": "H3",
+      "observed_history_status": "RESOLVED",
+      "observed_dispatch": "eligible"
+    },
+    {
+      "defect": "ignore_dispatch_boundary",
+      "id": "H4",
+      "observed_history_status": "RESOLVED",
+      "observed_dispatch": "eligible"
+    },
+    {
+      "defect": "assume_pending_applies",
+      "id": "H5",
+      "observed_history_status": "RESOLVED",
+      "observed_dispatch": "eligible"
+    },
+    {
+      "defect": "ignore_completeness",
+      "id": "H6",
+      "observed_history_status": "RESOLVED",
+      "observed_dispatch": "eligible"
+    }
+  ]
+}

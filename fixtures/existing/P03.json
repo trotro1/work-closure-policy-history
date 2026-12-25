@@ -1,0 +1,56 @@
+{
+  "id": "P03",
+  "description": "Dispatch policy missing",
+  "source": "Dec/0025,0028",
+  "group": "record",
+  "pair": null,
+  "record": {
+    "scope": "tenant-A",
+    "order": "order-7",
+    "attempt": "attempt-2",
+    "action": "{\"amount\":4000,\"destination\":\"synthetic-payee\",\"currency\":\"USD\"}",
+    "nonce": "challenge-2",
+    "nonce_verified_fresh": true,
+    "start_tick": 10,
+    "decision_tick": 20,
+    "holder_isolation_verified": true,
+    "dispatch_guard_verified": true,
+    "history_gap": false,
+    "approvals": [
+      {
+        "actor": "P1",
+        "scope": "tenant-A",
+        "order": "order-7",
+        "digest": "13483c152b3903078281ac63abb77ce3a630e2115f931213c81e35ffbc787c54",
+        "verified": true
+      }
+    ],
+    "policy_at_dispatch": null,
+    "holder_answer": {
+      "source": "independent-holder",
+      "verified": true,
+      "scope": "tenant-A",
+      "order": "order-7",
+      "attempt": "attempt-2",
+      "nonce": "challenge-2",
+      "digest": "13483c152b3903078281ac63abb77ce3a630e2115f931213c81e35ffbc787c54",
+      "received_tick": 15,
+      "decision": "yes"
+    },
+    "observations": [
+      {
+        "kind": "inventory",
+        "source": "independent-bank",
+        "verified": true,
+        "scope": "tenant-A",
+        "order": "order-7",
+        "commits": [],
+        "complete": true,
+        "settled": true,
+        "query_attempt": "attempt-2",
+        "observed_tick": 18
+      }
+    ],
+    "withdrawal": null
+  }
+}

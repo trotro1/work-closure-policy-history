@@ -1,0 +1,85 @@
+{
+  "source_commit": "96f22ed90ec8de0f1836ae93b8b1c5a20442d4e1",
+  "source_repository": "https://github.com/trotro1/work-closure-reciprocal-verification",
+  "source_manifest_sha256": "2e12e5ec0f8c6243b8b1bf5270c2b380619ca528d79a36f3dafa72c61eea87cb",
+  "source_files": {
+    "o1/checker.py": "eabf1c8c350c3b05f3fd62e64eb2926e5a60a039c7108d68dcc7697fc188c863",
+    "o1/run_tests.py": "730137f67a2f97385768ffd944d77c9c262eb0b48950eb32c785e819be85b5fb",
+    "o1/fixtures/records.json": "69cc219b891948bb543846b9e9240eb60bfd6b5d29e584d8ab909dfef4eb9148",
+    "o1/fixtures/expected.json": "d861456e87f4439f82b2b208fc37f0b16d4518e2ef8e9563bbff39af59d2160c",
+    "o1/results/report.json": "c4646897e505518e3fde8379c57bd37fb308d2276735440ff0c9873c7c84030b"
+  },
+  "extracted": [
+    {
+      "id": "P01",
+      "original_record_canonical_sha256": "23665d8157518778d651f316b2eb147faa39102b6d17ef3792dff1290c9adf25",
+      "record_file_sha256": "ed623dc974d2a0c6447a929eee51a6358378eba31206c9a23a606385091c7724",
+      "expected_file_sha256": "31bb5bd38a18bef7db9608202973f43f508649c182357e6fbbdc10c9e1bfde01",
+      "source": "o1/fixtures/records.json and expected.json at pinned commit"
+    },
+    {
+      "id": "P02",
+      "original_record_canonical_sha256": "d4b3306b90b25210b75ad5c4a0c21bad156cd993e26e4fc49bae22117df87ca4",
+      "record_file_sha256": "23415b1bf3b742d1f0684f8f660c1fae485d6e9dd10c8b1b452a4e0b8a7ce7bd",
+      "expected_file_sha256": "7eefb0cfeeb6024b61600ab0093d4b594fa48869de69bb5fcb901525bf707067",
+      "source": "o1/fixtures/records.json and expected.json at pinned commit"
+    },
+    {
+      "id": "P03",
+      "original_record_canonical_sha256": "f014bb8e8782d0c7d6575f7816bed4d9db98f0c95ca34d14d9bd5ecd03854273",
+      "record_file_sha256": "9a55ab0759aeff981d9ad6e4d4560c19d21a699316185609fd9203fc5bd13c27",
+      "expected_file_sha256": "e51241e7d14fd5d5a3203be2ca4386179f0cfdd69ced6f69923b9d598e6537af",
+      "source": "o1/fixtures/records.json and expected.json at pinned commit"
+    },
+    {
+      "id": "P04",
+      "original_record_canonical_sha256": "c5fd8abad06e9be5f98c12763707707cd4cb2f25473ba0876f9d70e61352b921",
+      "record_file_sha256": "dcbe548b2ee4076e9d06e571acfc19aacaf34b5108495d054fe5d4d1ef49664d",
+      "expected_file_sha256": "c91a8f7dc93a7a6dd87e072b495be2f254ae7be27964c7cd2bfe25b6d34783be",
+      "source": "o1/fixtures/records.json and expected.json at pinned commit"
+    },
+    {
+      "id": "P05",
+      "original_record_canonical_sha256": "7a440b672648748183e6b029bffe8ec8a4e87297fdcea519ccc99be7357567e7",
+      "record_file_sha256": "dbef821c10e3a9335f819d800546377d2c15901390e78a8314a3a79b2bceeed5",
+      "expected_file_sha256": "7eefb0cfeeb6024b61600ab0093d4b594fa48869de69bb5fcb901525bf707067",
+      "source": "o1/fixtures/records.json and expected.json at pinned commit"
+    },
+    {
+      "id": "P06",
+      "original_record_canonical_sha256": "ff2359ae4d0fa2523853be404edec50c240ed1cc00fe4309be40a644ebc9139f",
+      "record_file_sha256": "a90c9d10bdd3529acc9db6537122f410f09422bb93b8361ec9adf3c194f2748b",
+      "expected_file_sha256": "c91a8f7dc93a7a6dd87e072b495be2f254ae7be27964c7cd2bfe25b6d34783be",
+      "source": "o1/fixtures/records.json and expected.json at pinned commit"
+    },
+    {
+      "id": "P07",
+      "original_record_canonical_sha256": "0261c833daddd1d6c29fa4b6cc46266ced2f09c740d136f6a17e2a9660751855",
+      "record_file_sha256": "34d7bd9decb49ac84864acb7f78df05c71c06305269e11339a53bc216dc4e357",
+      "expected_file_sha256": "e51241e7d14fd5d5a3203be2ca4386179f0cfdd69ced6f69923b9d598e6537af",
+      "source": "o1/fixtures/records.json and expected.json at pinned commit"
+    },
+    {
+      "id": "P08",
+      "original_record_canonical_sha256": "31e33f7b095ddd6e5a6de2278d68f516ca27029c9d213ba5b9cc60e939a3093f",
+      "record_file_sha256": "51181cc8f421c0fb580acd297b5e19af8ce6f745a73c8d95b4e5c3889f222998",
+      "expected_file_sha256": "37cd1800027e4ce74e91ad5f0bc9902c8720d9a65a23d669ccd1a922f6c01399",
+      "source": "o1/fixtures/records.json and expected.json at pinned commit"
+    },
+    {
+      "id": "P09",
+      "original_record_canonical_sha256": "438837b16780ebd846f516cc98e0f0af533a984665e14ff8a191c815e2989529",
+      "record_file_sha256": "a5619ce23a49be7509723ebb7bfcac86c381da6d60fc1abdc99a252d4d05e9f7",
+      "expected_file_sha256": "820bb0fe5d34ce30c514b104aa45dcd198fc018b82aa042fa406f2f711e0d12c",
+      "source": "o1/fixtures/records.json and expected.json at pinned commit"
+    },
+    {
+      "id": "P10",
+      "original_record_canonical_sha256": "4f8304ef0df28340e7038feb68b9db6ce4a54fba32f7144f73250f5d3f5fb04a",
+      "record_file_sha256": "0e5e1878b63be464e7ac0b64c7a6cad20eeddf882e06f890607383cd5514ef77",
+      "expected_file_sha256": "7eefb0cfeeb6024b61600ab0093d4b594fa48869de69bb5fcb901525bf707067",
+      "source": "o1/fixtures/records.json and expected.json at pinned commit"
+    }
+  ],
+  "extraction_scope": "JSON objects and original expected vectors are unchanged; serialization as one case per file has different file digests. Original O1 checker copied byte-identically."
+}
